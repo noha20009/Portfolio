@@ -70,7 +70,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-on-surface-variant mb-1">Localisation</p>
-                  <p className="text-on-surface font-medium">Béni Mellal, Maroc</p>
+                  <p className="text-on-surface font-medium">Tanger, Maroc · Mobile à Marrakech</p>
                 </div>
               </div>
             </Reveal>

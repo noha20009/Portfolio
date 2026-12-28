@@ -65,9 +65,9 @@ const About = () => {
             <div className="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary mb-2 transition-transform duration-300 group-hover:scale-110">
               <Code2 size={26} />
             </div>
-            <h3 className="text-xl font-bold text-on-surface">Formation Full Stack Java</h3>
+            <h3 className="text-xl font-bold text-on-surface">Formation Full Stack à l’ENAA</h3>
             <p className="text-on-surface-variant mb-4">
-              Reconversion intensive et certifiante chez Simplon. Maîtrise de l'écosystème Java (Spring Boot), du développement front-end moderne (React), et des pratiques de développement collaboratif (Git, Agile).
+              Formation en développement Full Stack à l’École Numérique Ahmed Hansali, à Béni Mellal, de septembre 2025 à septembre 2026.
             </p>
             <div className="flex flex-wrap gap-2 mt-auto">
               {['Java', 'Spring Boot', 'SQL', 'React'].map((t) => (

@@ -7,9 +7,31 @@ const timeline = [
     icon: <Briefcase size={20} />,
     date: '09/26 – Présent',
     title: 'Développeuse Web Full Stack',
-    place: 'TranMarhaba',
-    desc: "Participation au développement et à la maintenance d'applications web internes : conception de composants front-end et d'API back-end, intégration continue, travail en équipe selon la méthodologie Agile. Prise en charge complète du cycle de développement (back-end, front-end, tests et déploiement) sur cinq projets : gestion des formations et attestations (Python), application ETL (extraction/nettoyage/transformation des données), application JMP (planification de déplacements avec calcul automatique des distances et durées, déployée sur les postes des collègues), application de gestion de flotte et suivi des pneus (architecture en couches, BDD relationnelle), et API REST Node.js/Express + React pour la gestion de flotte et suivi des pneus (transactions MySQL atomiques, RBAC JWT, alertes d'usure et d'échéances, import Excel, 33 tests Jest, déploiement Docker ou installation Electron).",
-    tags: ['Python', 'Node.js', 'Express', 'React', 'JavaScript', 'Java', 'Spring Security (JWT)', 'MySQL', 'Git', 'Docker', 'Electron', 'Jest', 'Agile'],
+    place: 'TransMarhaba',
+    desc: "Développement et maintenance d'applications internes en méthodologie Agile, du back-end au déploiement, sur cinq projets.",
+    projects: [
+      {
+        name: 'Gestion de flotte et suivi des pneus',
+        details: "React, Node.js/Express et MySQL. Suivi de l'usure, alertes, rôles (JWT), import Excel, 33 tests Jest et déploiement Docker.",
+      },
+      {
+        name: 'Cartes chauffeurs avec QR code',
+        details: 'consultation du score en temps réel et espace responsable pour gérer les points et les infractions.',
+      },
+      {
+        name: 'Planification des déplacements (JMP)',
+        details: 'calcul automatique des distances et des durées, application installée sur les postes des collègues.',
+      },
+      {
+        name: 'Formations et attestations',
+        details: 'application Python de gestion des formations et de génération des attestations.',
+      },
+      {
+        name: 'Outil ETL',
+        details: 'extraction, nettoyage et transformation des données.',
+      },
+    ],
+    tags: ['React', 'JavaScript', 'Node.js', 'Express', 'MySQL', 'Python', 'Java', 'Spring Security', 'JWT', 'Jest', 'Git', 'Docker', 'Electron'],
   },
   {
     icon: <Briefcase size={20} />,
@@ -60,6 +82,17 @@ const Experience = () => {
                 <h3 className="text-lg font-bold text-on-surface mb-1">{entry.title}</h3>
                 <p className="text-sm font-medium text-on-surface-variant mb-4">{entry.place}</p>
                 <p className="text-sm text-on-surface-variant mb-4">{entry.desc}</p>
+                {entry.projects && (
+                  <ul className="list-disc pl-5 mb-4 space-y-1.5 text-sm text-on-surface-variant marker:text-tertiary">
+                    {entry.projects.map((project) => (
+                      <li key={project.name}>
+                        <strong className="font-semibold text-on-surface">{project.name}</strong>
+                        {' : '}
+                        {project.details}
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 <div className="flex flex-wrap gap-2">
                   {entry.tags.map((tag) => (
                     <span key={tag} className="px-3 py-1 bg-teal-100/50 rounded-full text-xs font-semibold text-tertiary">
